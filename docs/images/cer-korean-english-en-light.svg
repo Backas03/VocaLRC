@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 56 800 186" width="800" height="186" role="img" font-family="-apple-system,'Segoe UI','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif">
+<title>Transcription errors on Korean and English songs</title><desc>VocaLRC: 20 Korean songs, CER 16.7 %, 18 English songs, CER 9.8 %; Cohere Transcribe 2 †: 20 Korean songs, CER 17.1 %, 18 English songs, CER 8.6 %; Whisper large-v3: 20 Korean songs, CER 18.0 %, 18 English songs, CER 10.1 %; Whisper large-v3-turbo: 20 Korean songs, CER 20.7 %, 18 English songs, CER 10.5 %</desc>
+<text x="224.0" y="84.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">20 Korean songs, CER</text>
+<line x1="224.0" x2="224.0" y1="98" y2="226" stroke="#e4e7eb"/>
+<path d="M224.0 105.0h170.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-170.3z" fill="#257de0"/>
+<text x="406.3" y="119.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="700">16.7 %</text>
+<text x="212.0" y="119.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="600">VocaLRC</text>
+<path d="M224.0 137.0h174.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-174.4z" fill="#8c959f"/>
+<text x="410.4" y="151.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">17.1 %</text>
+<text x="212.0" y="151.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">Cohere Transcribe 2 †</text>
+<path d="M224.0 169.0h183.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-183.8z" fill="#8c959f"/>
+<text x="419.8" y="183.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">18.0 %</text>
+<text x="212.0" y="183.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">Whisper large-v3</text>
+<path d="M224.0 201.0h212.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-212.0z" fill="#8c959f"/>
+<text x="448.0" y="215.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">20.7 %</text>
+<text x="212.0" y="215.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">Whisper large-v3-turbo</text>
+<text x="504.0" y="84.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">18 English songs, CER</text>
+<line x1="504.0" x2="504.0" y1="98" y2="226" stroke="#e4e7eb"/>
+<path d="M504.0 105.0h98.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-98.3z" fill="#257de0"/>
+<text x="614.3" y="119.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">9.8 %</text>
+<path d="M504.0 137.0h85.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-85.7z" fill="#8c959f"/>
+<text x="601.7" y="151.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="700">8.6 %</text>
+<path d="M504.0 169.0h101.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-101.4z" fill="#8c959f"/>
+<text x="617.4" y="183.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">10.1 %</text>
+<path d="M504.0 201.0h105.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-105.6z" fill="#8c959f"/>
+<text x="621.6" y="215.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">10.5 %</text>
+</svg>

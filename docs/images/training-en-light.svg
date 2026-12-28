@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 56 800 154" width="800" height="154" role="img" font-family="-apple-system,'Segoe UI','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif">
+<title>Training data of the alignment model</title><desc>Japanese Vocaloid: Songs 904, Lines 34,589, Hours 33.4; Korean: Songs 197, Lines 8,290, Hours 8.4; English: Songs 127, Lines 6,365, Hours 5.8</desc>
+<text x="224.0" y="84.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">Songs</text>
+<line x1="224.0" x2="224.0" y1="98" y2="194" stroke="#e4e7eb"/>
+<path d="M224.0 105.0h118.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-118.7z" fill="#257de0"/>
+<text x="354.7" y="119.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">904</text>
+<text x="212.0" y="119.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">Japanese Vocaloid</text>
+<path d="M224.0 137.0h22.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-22.7z" fill="#257de0"/>
+<text x="258.7" y="151.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">197</text>
+<text x="212.0" y="151.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">Korean</text>
+<path d="M224.0 169.0h13.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-13.2z" fill="#257de0"/>
+<text x="249.2" y="183.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">127</text>
+<text x="212.0" y="183.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">English</text>
+<text x="410.7" y="84.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">Lines</text>
+<line x1="410.7" x2="410.7" y1="98" y2="194" stroke="#e4e7eb"/>
+<path d="M410.7 105.0h118.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-118.7z" fill="#257de0"/>
+<text x="541.3" y="119.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">34,589</text>
+<path d="M410.7 137.0h25.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-25.4z" fill="#257de0"/>
+<text x="448.1" y="151.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">8,290</text>
+<path d="M410.7 169.0h18.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-18.6z" fill="#257de0"/>
+<text x="441.2" y="183.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">6,365</text>
+<text x="597.3" y="84.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">Hours</text>
+<line x1="597.3" x2="597.3" y1="98" y2="194" stroke="#e4e7eb"/>
+<path d="M597.3 105.0h118.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-118.7z" fill="#257de0"/>
+<text x="728.0" y="119.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">33.4</text>
+<path d="M597.3 137.0h26.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-26.9z" fill="#257de0"/>
+<text x="636.2" y="151.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">8.4</text>
+<path d="M597.3 169.0h17.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-17.3z" fill="#257de0"/>
+<text x="626.6" y="183.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">5.8</text>
+</svg>

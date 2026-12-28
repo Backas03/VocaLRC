@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 56 800 364" width="800" height="364" role="img" font-family="-apple-system,'Segoe UI','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif">
+<title>Lyrics transcription accuracy</title><desc>VocaLRC: Vocaloid 64.5, Japanese 85.7, Korean 83.3, English 90.2; Whisper large-v3: Vocaloid 56.0, Japanese 79.7, Korean 82.0, English 89.9; Whisper large-v3-turbo: Vocaloid 49.9, Japanese 81.2, Korean 79.3, English 89.5; Cohere Transcribe 2: Vocaloid 47.3, Korean 82.9, English 91.4</desc>
+<line x1="56" x2="776" y1="364.0" y2="364.0" stroke="#e4e7eb"/>
+<text x="46.0" y="368.0" fill="#59636e" font-size="12" text-anchor="end" font-weight="400">40 %</text>
+<line x1="56" x2="776" y1="322.0" y2="322.0" stroke="#e4e7eb"/>
+<text x="46.0" y="326.0" fill="#59636e" font-size="12" text-anchor="end" font-weight="400">50 %</text>
+<line x1="56" x2="776" y1="280.0" y2="280.0" stroke="#e4e7eb"/>
+<text x="46.0" y="284.0" fill="#59636e" font-size="12" text-anchor="end" font-weight="400">60 %</text>
+<line x1="56" x2="776" y1="238.0" y2="238.0" stroke="#e4e7eb"/>
+<text x="46.0" y="242.0" fill="#59636e" font-size="12" text-anchor="end" font-weight="400">70 %</text>
+<line x1="56" x2="776" y1="196.0" y2="196.0" stroke="#e4e7eb"/>
+<text x="46.0" y="200.0" fill="#59636e" font-size="12" text-anchor="end" font-weight="400">80 %</text>
+<line x1="56" x2="776" y1="154.0" y2="154.0" stroke="#e4e7eb"/>
+<text x="46.0" y="158.0" fill="#59636e" font-size="12" text-anchor="end" font-weight="400">90 %</text>
+<line x1="56" x2="776" y1="112.0" y2="112.0" stroke="#e4e7eb"/>
+<text x="46.0" y="116.0" fill="#59636e" font-size="12" text-anchor="end" font-weight="400">100 %</text>
+<line x1="16" x2="48" y1="76" y2="76" stroke="#257de0" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="32.0" cy="76.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="56.0" y="80.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">VocaLRC</text>
+<line x1="132" x2="164" y1="76" y2="76" stroke="#008f73" stroke-width="2" stroke-dasharray="2 4"/>
+<polygon points="148.0,70.0 154.0,81.0 142.0,81.0" fill="#008f73" stroke="#ffffff" stroke-width="2"/>
+<text x="172.0" y="80.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">Whisper large-v3</text>
+<line x1="314" x2="346" y1="76" y2="76" stroke="#e0601f" stroke-width="2" stroke-dasharray="10 5"/>
+<rect x="325.0" y="71.0" width="10" height="10" fill="#e0601f" stroke="#ffffff" stroke-width="2"/>
+<text x="354.0" y="80.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">Whisper large-v3-turbo</text>
+<line x1="541" x2="573" y1="76" y2="76" stroke="#b97f00" stroke-width="2" stroke-dasharray="10 4 2 4"/>
+<polygon points="557.0,70.0 563.0,76.0 557.0,82.0 551.0,76.0" fill="#b97f00" stroke="#ffffff" stroke-width="2"/>
+<text x="581.0" y="80.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">Cohere Transcribe 2 †</text>
+<line x1="506.0" y1="183.8" x2="686.0" y2="148.1" stroke="#b97f00" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 4 2 4"/>
+<polygon points="146.0,327.3 152.0,333.3 146.0,339.3 140.0,333.3" fill="#b97f00" stroke="#ffffff" stroke-width="2"/>
+<polygon points="506.0,177.8 512.0,183.8 506.0,189.8 500.0,183.8" fill="#b97f00" stroke="#ffffff" stroke-width="2"/>
+<polygon points="686.0,142.1 692.0,148.1 686.0,154.1 680.0,148.1" fill="#b97f00" stroke="#ffffff" stroke-width="2"/>
+<line x1="146.0" y1="322.4" x2="326.0" y2="191.0" stroke="#e0601f" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 5"/>
+<line x1="326.0" y1="191.0" x2="506.0" y2="198.9" stroke="#e0601f" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 5"/>
+<line x1="506.0" y1="198.9" x2="686.0" y2="156.1" stroke="#e0601f" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 5"/>
+<rect x="141.0" y="317.4" width="10" height="10" fill="#e0601f" stroke="#ffffff" stroke-width="2"/>
+<rect x="321.0" y="186.0" width="10" height="10" fill="#e0601f" stroke="#ffffff" stroke-width="2"/>
+<rect x="501.0" y="193.9" width="10" height="10" fill="#e0601f" stroke="#ffffff" stroke-width="2"/>
+<rect x="681.0" y="151.1" width="10" height="10" fill="#e0601f" stroke="#ffffff" stroke-width="2"/>
+<line x1="146.0" y1="296.8" x2="326.0" y2="197.3" stroke="#008f73" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 4"/>
+<line x1="326.0" y1="197.3" x2="506.0" y2="187.6" stroke="#008f73" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 4"/>
+<line x1="506.0" y1="187.6" x2="686.0" y2="154.4" stroke="#008f73" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 4"/>
+<polygon points="146.0,290.8 152.0,301.8 140.0,301.8" fill="#008f73" stroke="#ffffff" stroke-width="2"/>
+<polygon points="326.0,191.3 332.0,202.3 320.0,202.3" fill="#008f73" stroke="#ffffff" stroke-width="2"/>
+<polygon points="506.0,181.6 512.0,192.6 500.0,192.6" fill="#008f73" stroke="#ffffff" stroke-width="2"/>
+<polygon points="686.0,148.4 692.0,159.4 680.0,159.4" fill="#008f73" stroke="#ffffff" stroke-width="2"/>
+<line x1="146.0" y1="261.1" x2="326.0" y2="172.1" stroke="#257de0" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<line x1="326.0" y1="172.1" x2="506.0" y2="182.1" stroke="#257de0" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<line x1="506.0" y1="182.1" x2="686.0" y2="153.2" stroke="#257de0" stroke-width="4" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="146.0" cy="261.1" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="326.0" cy="172.1" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="506.0" cy="182.1" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="686.0" cy="153.2" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="146.0" y="248.1" fill="#257de0" font-size="14" text-anchor="middle" font-weight="600">64.5</text>
+<text x="146.0" y="388.0" fill="#1f2328" font-size="13" text-anchor="middle" font-weight="400">Vocaloid</text>
+<text x="326.0" y="159.1" fill="#257de0" font-size="14" text-anchor="middle" font-weight="600">85.7</text>
+<text x="326.0" y="388.0" fill="#1f2328" font-size="13" text-anchor="middle" font-weight="400">Japanese</text>
+<text x="506.0" y="169.1" fill="#257de0" font-size="14" text-anchor="middle" font-weight="600">83.3</text>
+<text x="506.0" y="388.0" fill="#1f2328" font-size="13" text-anchor="middle" font-weight="400">Korean</text>
+<text x="686.0" y="118.1" fill="#b97f00" font-size="12" text-anchor="middle" font-weight="400">Cohere Transcribe 2 91.4</text>
+<text x="686.0" y="135.1" fill="#257de0" font-size="14" text-anchor="middle" font-weight="600">90.2</text>
+<text x="686.0" y="388.0" fill="#1f2328" font-size="13" text-anchor="middle" font-weight="400">English</text>
+</svg>

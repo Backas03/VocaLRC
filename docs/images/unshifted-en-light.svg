@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 56 800 486" width="800" height="486" role="img" font-family="-apple-system,'Segoe UI','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif">
+<title>Lines within 0.3 seconds, without offset correction</title><desc>Jamendo English songs: VocaLRC 93.1 %, MMS 75.8 %, Whisper large-v3-turbo 31.2 %; Japanese Vocaloid songs: VocaLRC 84.7 %, MMS 38.4 %, Whisper large-v3-turbo 52.4 %; Japanese songs by human singers: VocaLRC 46.0 %, MMS 50.4 %, Whisper large-v3-turbo 31.4 %; Korean songs, first set: VocaLRC 63.8 %, MMS 44.4 %, Whisper large-v3-turbo 32.6 %; Korean songs, second set: VocaLRC 41.7 %, MMS 35.5 %, Whisper large-v3-turbo 20.0 %; English songs, first set: VocaLRC 61.4 %, MMS 42.6 %, Whisper large-v3-turbo 34.4 %; English songs, second set: VocaLRC 45.7 %, MMS 37.7 %, Whisper large-v3-turbo 25.0 %</desc>
+<rect x="16" y="69" width="13" height="13" rx="3" fill="#257de0"/>
+<text x="36.0" y="80.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">VocaLRC</text>
+<rect x="116" y="69" width="13" height="13" rx="3" fill="#d6568c"/>
+<text x="136.0" y="80.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">MMS</text>
+<rect x="186" y="69" width="13" height="13" rx="3" fill="#e0601f"/>
+<text x="206.0" y="80.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">Whisper large-v3-turbo</text>
+<line x1="238" x2="238" y1="96" y2="522" stroke="#e4e7eb"/>
+<text x="226.0" y="118.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">Jamendo English songs</text>
+<text x="226.0" y="136.0" fill="#59636e" font-size="12" text-anchor="end" font-weight="400">timed by hand · 20 songs · 868 lines</text>
+<path d="M238.0 100.0h452.2a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-452.2z" fill="#257de0"/>
+<text x="701.2" y="111.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">93.1 %</text>
+<path d="M238.0 115.0h367.4a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-367.4z" fill="#d6568c"/>
+<text x="616.4" y="126.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">75.8 %</text>
+<path d="M238.0 130.0h148.9a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-148.9z" fill="#e0601f"/>
+<text x="397.9" y="141.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">31.2 %</text>
+<text x="226.0" y="180.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">Japanese Vocaloid songs</text>
+<text x="226.0" y="198.0" fill="#59636e" font-size="12" text-anchor="end" font-weight="400">29 songs · 1,329 lines</text>
+<path d="M238.0 162.0h411.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-411.0z" fill="#257de0"/>
+<text x="660.0" y="173.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">84.7 %</text>
+<path d="M238.0 177.0h184.2a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-184.2z" fill="#d6568c"/>
+<text x="433.2" y="188.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">38.4 %</text>
+<path d="M238.0 192.0h252.8a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-252.8z" fill="#e0601f"/>
+<text x="501.8" y="203.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">52.4 %</text>
+<text x="226.0" y="242.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">Japanese songs by human singers</text>
+<text x="226.0" y="260.0" fill="#59636e" font-size="12" text-anchor="end" font-weight="400">18 songs · 831 lines</text>
+<path d="M238.0 224.0h221.4a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-221.4z" fill="#257de0"/>
+<text x="470.4" y="235.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">46.0 %</text>
+<path d="M238.0 239.0h243.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-243.0z" fill="#d6568c"/>
+<text x="492.0" y="250.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">50.4 %</text>
+<path d="M238.0 254.0h149.9a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-149.9z" fill="#e0601f"/>
+<text x="398.9" y="265.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">31.4 %</text>
+<text x="226.0" y="304.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">Korean songs, first set</text>
+<text x="226.0" y="322.0" fill="#59636e" font-size="12" text-anchor="end" font-weight="400">20 songs · 754 lines</text>
+<path d="M238.0 286.0h308.6a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-308.6z" fill="#257de0"/>
+<text x="557.6" y="297.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">63.8 %</text>
+<path d="M238.0 301.0h213.6a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-213.6z" fill="#d6568c"/>
+<text x="462.6" y="312.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">44.4 %</text>
+<path d="M238.0 316.0h155.7a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-155.7z" fill="#e0601f"/>
+<text x="404.7" y="327.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">32.6 %</text>
+<text x="226.0" y="366.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">Korean songs, second set</text>
+<text x="226.0" y="384.0" fill="#59636e" font-size="12" text-anchor="end" font-weight="400">20 songs · 690 lines</text>
+<path d="M238.0 348.0h200.3a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-200.3z" fill="#257de0"/>
+<text x="449.3" y="359.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">41.7 %</text>
+<path d="M238.0 363.0h169.9a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-169.9z" fill="#d6568c"/>
+<text x="418.9" y="374.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">35.5 %</text>
+<path d="M238.0 378.0h94.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-94.0z" fill="#e0601f"/>
+<text x="343.0" y="389.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">20.0 %</text>
+<text x="226.0" y="428.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">English songs, first set</text>
+<text x="226.0" y="446.0" fill="#59636e" font-size="12" text-anchor="end" font-weight="400">18 songs · 947 lines</text>
+<path d="M238.0 410.0h296.9a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-296.9z" fill="#257de0"/>
+<text x="545.9" y="421.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">61.4 %</text>
+<path d="M238.0 425.0h204.7a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-204.7z" fill="#d6568c"/>
+<text x="453.7" y="436.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">42.6 %</text>
+<path d="M238.0 440.0h164.6a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-164.6z" fill="#e0601f"/>
+<text x="413.6" y="451.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">34.4 %</text>
+<text x="226.0" y="490.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">English songs, second set</text>
+<text x="226.0" y="508.0" fill="#59636e" font-size="12" text-anchor="end" font-weight="400">20 songs · 879 lines</text>
+<path d="M238.0 472.0h219.9a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-219.9z" fill="#257de0"/>
+<text x="468.9" y="483.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">45.7 %</text>
+<path d="M238.0 487.0h180.7a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-180.7z" fill="#d6568c"/>
+<text x="429.7" y="498.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">37.7 %</text>
+<path d="M238.0 502.0h118.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-118.5z" fill="#e0601f"/>
+<text x="367.5" y="513.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">25.0 %</text>
+</svg>

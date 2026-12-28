@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 56 800 282" width="800" height="282" role="img" font-family="-apple-system,'Segoe UI','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif">
+<title>Transcription errors on 29 Vocaloid songs</title><desc>VocaLRC: CER 35.5 %, Kana CER 25.0 %; Whisper large-v3: CER 44.0 %, Kana CER 33.7 %; Whisper large-v2 †: CER 45.8 %, Kana CER 35.4 %; HeartTranscriptor †: CER 46.0 %, Kana CER 36.2 %; Whisper large-v3-turbo: CER 50.1 %, Kana CER 38.6 %; Cohere Transcribe 2 †: CER 52.7 %, Kana CER 41.5 %; Qwen3-ASR 1.7B †: CER 63.4 %, Kana CER 52.3 %</desc>
+<text x="224.0" y="84.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="600">CER</text>
+<line x1="224.0" x2="224.0" y1="98" y2="322" stroke="#30363d"/>
+<path d="M224.0 105.0h116.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-116.9z" fill="#4a9df5"/>
+<text x="352.9" y="119.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="700">35.5 %</text>
+<text x="212.0" y="119.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="600">VocaLRC</text>
+<path d="M224.0 137.0h145.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-145.9z" fill="#6e7681"/>
+<text x="381.9" y="151.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">44.0 %</text>
+<text x="212.0" y="151.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">Whisper large-v3</text>
+<path d="M224.0 169.0h152.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-152.0z" fill="#6e7681"/>
+<text x="388.0" y="183.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">45.8 %</text>
+<text x="212.0" y="183.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">Whisper large-v2 †</text>
+<path d="M224.0 201.0h152.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-152.7z" fill="#6e7681"/>
+<text x="388.7" y="215.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">46.0 %</text>
+<text x="212.0" y="215.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">HeartTranscriptor †</text>
+<path d="M224.0 233.0h166.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-166.7z" fill="#6e7681"/>
+<text x="402.7" y="247.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">50.1 %</text>
+<text x="212.0" y="247.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">Whisper large-v3-turbo</text>
+<path d="M224.0 265.0h175.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-175.5z" fill="#6e7681"/>
+<text x="411.5" y="279.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">52.7 %</text>
+<text x="212.0" y="279.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">Cohere Transcribe 2 †</text>
+<path d="M224.0 297.0h212.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-212.0z" fill="#6e7681"/>
+<text x="448.0" y="311.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">63.4 %</text>
+<text x="212.0" y="311.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">Qwen3-ASR 1.7B †</text>
+<text x="504.0" y="84.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="600">Kana CER</text>
+<line x1="504.0" x2="504.0" y1="98" y2="322" stroke="#30363d"/>
+<path d="M504.0 105.0h81.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-81.2z" fill="#4a9df5"/>
+<text x="597.2" y="119.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="700">25.0 %</text>
+<path d="M504.0 137.0h110.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-110.8z" fill="#6e7681"/>
+<text x="626.8" y="151.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">33.7 %</text>
+<path d="M504.0 169.0h116.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-116.6z" fill="#6e7681"/>
+<text x="632.6" y="183.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">35.4 %</text>
+<path d="M504.0 201.0h119.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-119.3z" fill="#6e7681"/>
+<text x="635.3" y="215.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">36.2 %</text>
+<path d="M504.0 233.0h127.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-127.5z" fill="#6e7681"/>
+<text x="643.5" y="247.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">38.6 %</text>
+<path d="M504.0 265.0h137.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-137.4z" fill="#6e7681"/>
+<text x="653.4" y="279.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">41.5 %</text>
+<path d="M504.0 297.0h174.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-174.2z" fill="#6e7681"/>
+<text x="690.2" y="311.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">52.3 %</text>
+</svg>

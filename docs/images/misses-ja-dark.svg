@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 56 800 486" width="800" height="486" role="img" font-family="-apple-system,'Segoe UI','Yu Gothic UI','Hiragino Sans','Noto Sans JP',Helvetica,Arial,sans-serif">
+<title>大幅なズレ: 1秒を超えてズレた行</title><desc>Jamendo英語曲: VocaLRC 1.7 %, MMS 22.1 %, Whisper large-v3-turbo 19.8 %; 日本語VOCALOID楽曲: VocaLRC 2.6 %, MMS 19.8 %, Whisper large-v3-turbo 23.4 %; 日本語人間歌唱楽曲: VocaLRC 3.0 %, MMS 7.8 %, Whisper large-v3-turbo 12.0 %; 韓国語楽曲（第1セット）: VocaLRC 2.0 %, MMS 9.4 %, Whisper large-v3-turbo 28.0 %; 韓国語楽曲（第2セット）: VocaLRC 2.3 %, MMS 11.9 %, Whisper large-v3-turbo 26.8 %; 英語楽曲（第1セット）: VocaLRC 5.0 %, MMS 20.1 %, Whisper large-v3-turbo 20.8 %; 英語楽曲（第2セット）: VocaLRC 4.9 %, MMS 25.4 %, Whisper large-v3-turbo 27.3 %</desc>
+<rect x="16" y="69" width="13" height="13" rx="3" fill="#4a9df5"/>
+<text x="36.0" y="80.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">VocaLRC</text>
+<rect x="116" y="69" width="13" height="13" rx="3" fill="#ee7fac"/>
+<text x="136.0" y="80.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">MMS</text>
+<rect x="186" y="69" width="13" height="13" rx="3" fill="#f0834a"/>
+<text x="206.0" y="80.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">Whisper large-v3-turbo</text>
+<line x1="238" x2="238" y1="96" y2="522" stroke="#30363d"/>
+<text x="226.0" y="118.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">Jamendo英語曲</text>
+<text x="226.0" y="136.0" fill="#9198a1" font-size="12" text-anchor="end" font-weight="400">手動タイミング・20曲・868行</text>
+<path d="M238.0 100.0h25.8a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-25.8z" fill="#4a9df5"/>
+<text x="274.8" y="111.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="700">1.7 %</text>
+<path d="M238.0 115.0h382.8a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-382.8z" fill="#ee7fac"/>
+<text x="631.8" y="126.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="400">22.1 %</text>
+<path d="M238.0 130.0h342.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-342.5z" fill="#f0834a"/>
+<text x="591.5" y="141.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="400">19.8 %</text>
+<text x="226.0" y="180.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">日本語VOCALOID楽曲</text>
+<text x="226.0" y="198.0" fill="#9198a1" font-size="12" text-anchor="end" font-weight="400">29曲・1,329行</text>
+<path d="M238.0 162.0h41.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-41.5z" fill="#4a9df5"/>
+<text x="290.5" y="173.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="700">2.6 %</text>
+<path d="M238.0 177.0h342.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-342.5z" fill="#ee7fac"/>
+<text x="591.5" y="188.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="400">19.8 %</text>
+<path d="M238.0 192.0h405.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-405.5z" fill="#f0834a"/>
+<text x="654.5" y="203.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="400">23.4 %</text>
+<text x="226.0" y="242.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">日本語人間歌唱楽曲</text>
+<text x="226.0" y="260.0" fill="#9198a1" font-size="12" text-anchor="end" font-weight="400">18曲・831行</text>
+<path d="M238.0 224.0h48.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-48.5z" fill="#4a9df5"/>
+<text x="297.5" y="235.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="700">3.0 %</text>
+<path d="M238.0 239.0h132.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-132.5z" fill="#ee7fac"/>
+<text x="381.5" y="250.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="400">7.8 %</text>
+<path d="M238.0 254.0h206.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-206.0z" fill="#f0834a"/>
+<text x="455.0" y="265.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="400">12.0 %</text>
+<text x="226.0" y="304.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">韓国語楽曲（第1セット）</text>
+<text x="226.0" y="322.0" fill="#9198a1" font-size="12" text-anchor="end" font-weight="400">20曲・754行</text>
+<path d="M238.0 286.0h31.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-31.0z" fill="#4a9df5"/>
+<text x="280.0" y="297.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="700">2.0 %</text>
+<path d="M238.0 301.0h160.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-160.5z" fill="#ee7fac"/>
+<text x="409.5" y="312.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="400">9.4 %</text>
+<path d="M238.0 316.0h486.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-486.0z" fill="#f0834a"/>
+<text x="735.0" y="327.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="400">28.0 %</text>
+<text x="226.0" y="366.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">韓国語楽曲（第2セット）</text>
+<text x="226.0" y="384.0" fill="#9198a1" font-size="12" text-anchor="end" font-weight="400">20曲・690行</text>
+<path d="M238.0 348.0h36.2a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-36.2z" fill="#4a9df5"/>
+<text x="285.2" y="359.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="700">2.3 %</text>
+<path d="M238.0 363.0h204.2a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-204.2z" fill="#ee7fac"/>
+<text x="453.2" y="374.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="400">11.9 %</text>
+<path d="M238.0 378.0h465.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-465.0z" fill="#f0834a"/>
+<text x="714.0" y="389.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="400">26.8 %</text>
+<text x="226.0" y="428.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">英語楽曲（第1セット）</text>
+<text x="226.0" y="446.0" fill="#9198a1" font-size="12" text-anchor="end" font-weight="400">18曲・947行</text>
+<path d="M238.0 410.0h83.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-83.5z" fill="#4a9df5"/>
+<text x="332.5" y="421.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="700">5.0 %</text>
+<path d="M238.0 425.0h347.8a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-347.8z" fill="#ee7fac"/>
+<text x="596.8" y="436.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="400">20.1 %</text>
+<path d="M238.0 440.0h360.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-360.0z" fill="#f0834a"/>
+<text x="609.0" y="451.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="400">20.8 %</text>
+<text x="226.0" y="490.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">英語楽曲（第2セット）</text>
+<text x="226.0" y="508.0" fill="#9198a1" font-size="12" text-anchor="end" font-weight="400">20曲・879行</text>
+<path d="M238.0 472.0h81.8a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-81.8z" fill="#4a9df5"/>
+<text x="330.8" y="483.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="700">4.9 %</text>
+<path d="M238.0 487.0h440.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-440.5z" fill="#ee7fac"/>
+<text x="689.5" y="498.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="400">25.4 %</text>
+<path d="M238.0 502.0h473.8a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-473.8z" fill="#f0834a"/>
+<text x="722.8" y="513.0" fill="#f0f6fc" font-size="12" text-anchor="start" font-weight="400">27.3 %</text>
+</svg>

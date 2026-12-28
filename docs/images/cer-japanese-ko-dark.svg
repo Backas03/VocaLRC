@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 56 800 154" width="800" height="154" role="img" font-family="-apple-system,'Segoe UI','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif">
+<title>일본어 일반 가수 18곡 받아쓰기 오류율</title><desc>VocaLRC: CER 14.3 %, Kana CER 9.8 %; Whisper large-v3-turbo: CER 18.8 %, Kana CER 14.3 %; Whisper large-v3: CER 20.3 %, Kana CER 15.7 %</desc>
+<text x="224.0" y="84.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="600">CER</text>
+<line x1="224.0" x2="224.0" y1="98" y2="194" stroke="#30363d"/>
+<path d="M224.0 105.0h148.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-148.2z" fill="#4a9df5"/>
+<text x="384.2" y="119.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="700">14.3 %</text>
+<text x="212.0" y="119.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="600">VocaLRC</text>
+<path d="M224.0 137.0h196.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-196.0z" fill="#6e7681"/>
+<text x="432.0" y="151.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">18.8 %</text>
+<text x="212.0" y="151.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">Whisper large-v3-turbo</text>
+<path d="M224.0 169.0h212.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-212.0z" fill="#6e7681"/>
+<text x="448.0" y="183.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">20.3 %</text>
+<text x="212.0" y="183.0" fill="#f0f6fc" font-size="13" text-anchor="end" font-weight="400">Whisper large-v3</text>
+<text x="504.0" y="84.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="600">Kana CER</text>
+<line x1="504.0" x2="504.0" y1="98" y2="194" stroke="#30363d"/>
+<path d="M504.0 105.0h100.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-100.3z" fill="#4a9df5"/>
+<text x="616.3" y="119.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="700">9.8 %</text>
+<path d="M504.0 137.0h148.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-148.2z" fill="#6e7681"/>
+<text x="664.2" y="151.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">14.3 %</text>
+<path d="M504.0 169.0h163.1a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-163.1z" fill="#6e7681"/>
+<text x="679.1" y="183.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">15.7 %</text>
+</svg>

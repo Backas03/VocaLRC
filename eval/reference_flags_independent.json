@@ -1,0 +1,323 @@
+{
+  "rule": {
+    "agree": 0.2,
+    "agree_on": "raw_onset_minus_global_lag",
+    "quorum": 2,
+    "lag": "median of onset - start over all placed lines of the witness in the language",
+    "miss": 0.3,
+    "miss_on": "shift_removed_residual",
+    "miss_by": "every_witness_that_placed_the_line",
+    "languages": [
+      "ja",
+      "ko",
+      "en"
+    ]
+  },
+  "witnesses": [
+    "cohere",
+    "acoustic",
+    "mms"
+  ],
+  "lags": {
+    "cohere": {
+      "ja": 0.4,
+      "ko": 0.27,
+      "en": 0.15
+    },
+    "acoustic": {
+      "ja": 0.35,
+      "ko": 0.2,
+      "en": 0.13
+    },
+    "mms": {
+      "ja": 0.32,
+      "ko": 0.26,
+      "en": 0.17
+    }
+  },
+  "lines": {
+    "happy_synthesizer": 50,
+    "tetoris": 57,
+    "mesmerizer": 34,
+    "senbonzakura": 26,
+    "world_is_mine": 53,
+    "rolling_girl": 28,
+    "suna_no_wakusei": 62,
+    "vampire": 52,
+    "miku_no_shoushitsu": 94,
+    "inochi_ni_kirawarete_iru": 61,
+    "kamippoina": 91,
+    "rabbit_hole": 72,
+    "amanojaku": 30,
+    "setsuna_trip": 51,
+    "king": 39,
+    "lost_ones_weeping": 27,
+    "roshin_yuukai": 35,
+    "fire_flower": 28,
+    "double_lariat": 21,
+    "just_be_friends": 48,
+    "rokuchounen": 57,
+    "asu_no_yozora": 38,
+    "charles": 56,
+    "goodbye_sengen": 29,
+    "phony": 37,
+    "cute_na_kanojo": 36,
+    "kyoufuu_all_back": 23,
+    "hito_mania": 48,
+    "override": 46,
+    "ko_bam_pyeonji": 27,
+    "ko_joeun_nal": 35,
+    "ko_modeun_nal": 27,
+    "ko_sagye": 37,
+    "ko_event_horizon": 57,
+    "ko_jujeohaneun": 33,
+    "ko_seonmul": 32,
+    "ko_bomnal": 60,
+    "ko_usan": 51,
+    "ko_still_life": 35,
+    "ko_sinhodeung": 51,
+    "ko_han_page": 37,
+    "ko_sarangeun_neul": 35,
+    "ko_georieseo": 44,
+    "ko_shampoo": 32,
+    "ko_neoui_uimi": 28,
+    "ko_palette": 39,
+    "ko_celebrity": 36,
+    "ko_bogosipda": 25,
+    "ko_naege_oneun_gil": 33,
+    "en_someone_like_you": 43,
+    "en_rolling_in_the_deep": 68,
+    "en_shape_of_you": 92,
+    "en_perfect": 45,
+    "en_bad_guy": 49,
+    "en_let_it_be": 48,
+    "en_bohemian_rhapsody": 50,
+    "en_viva_la_vida": 44,
+    "en_yellow": 37,
+    "en_lose_yourself": 93,
+    "en_someone_you_loved": 33,
+    "en_counting_stars": 69,
+    "en_believer": 57,
+    "en_drivers_license": 43,
+    "en_stay_with_me": 24,
+    "en_all_of_me": 51,
+    "en_wonderwall": 42,
+    "en_stressed_out": 59
+  },
+  "songs": {
+    "senbonzakura": [
+      16
+    ],
+    "world_is_mine": [
+      2,
+      8,
+      26,
+      36
+    ],
+    "rolling_girl": [
+      10
+    ],
+    "suna_no_wakusei": [
+      0,
+      16,
+      37,
+      49
+    ],
+    "vampire": [
+      19
+    ],
+    "kamippoina": [
+      33
+    ],
+    "king": [
+      32
+    ],
+    "lost_ones_weeping": [
+      1,
+      13,
+      15
+    ],
+    "just_be_friends": [
+      14
+    ],
+    "rokuchounen": [
+      56
+    ],
+    "charles": [
+      11,
+      19
+    ],
+    "phony": [
+      31
+    ],
+    "cute_na_kanojo": [
+      6
+    ],
+    "ko_bam_pyeonji": [
+      4
+    ],
+    "ko_joeun_nal": [
+      1,
+      32,
+      34
+    ],
+    "ko_modeun_nal": [
+      18
+    ],
+    "ko_sagye": [
+      2,
+      16,
+      33
+    ],
+    "ko_seonmul": [
+      5,
+      14
+    ],
+    "ko_usan": [
+      8,
+      15,
+      17,
+      21,
+      30
+    ],
+    "ko_still_life": [
+      0,
+      2,
+      4,
+      5,
+      21,
+      25
+    ],
+    "ko_sinhodeung": [
+      17,
+      26,
+      47
+    ],
+    "ko_han_page": [
+      15
+    ],
+    "ko_shampoo": [
+      12,
+      14,
+      25
+    ],
+    "ko_neoui_uimi": [
+      0
+    ],
+    "ko_palette": [
+      1,
+      3,
+      7,
+      8,
+      18,
+      22
+    ],
+    "ko_bogosipda": [
+      0,
+      19
+    ],
+    "ko_naege_oneun_gil": [
+      5,
+      7,
+      15,
+      32
+    ],
+    "en_someone_like_you": [
+      0,
+      16,
+      21,
+      23,
+      24,
+      32
+    ],
+    "en_rolling_in_the_deep": [
+      24
+    ],
+    "en_shape_of_you": [
+      87,
+      89
+    ],
+    "en_bad_guy": [
+      1,
+      3,
+      9,
+      13,
+      14,
+      15,
+      20,
+      25,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42
+    ],
+    "en_let_it_be": [
+      4,
+      8,
+      10,
+      20,
+      26,
+      29,
+      31,
+      32,
+      33,
+      34,
+      35,
+      39,
+      42
+    ],
+    "en_bohemian_rhapsody": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      13,
+      20,
+      21,
+      26,
+      27,
+      46,
+      47,
+      48
+    ],
+    "en_viva_la_vida": [
+      31,
+      36
+    ],
+    "en_yellow": [
+      11,
+      13,
+      24
+    ],
+    "en_lose_yourself": [
+      16,
+      19,
+      20,
+      23,
+      33,
+      35,
+      42,
+      44,
+      60,
+      69,
+      75,
+      81
+    ],
+    "en_drivers_license": [
+      17
+    ],
+    "en_all_of_me": [
+      7,
+      26,
+      48
+    ]
+  }
+}

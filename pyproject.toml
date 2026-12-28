@@ -1,0 +1,41 @@
+[project]
+name = "vocalrc"
+version = "0.0.1"
+description = "Synced lyrics for Vocaloid, Japanese, Korean and English songs"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "vocalrc/cmudict.LICENSE"]
+dependencies = [
+    "torch>=2.1",
+    "torchaudio>=2.1",
+    "transformers>=4.57,<5",
+    "soundfile>=0.12",
+    "numpy",
+    "rapidfuzz>=3",
+    "pyopenjtalk-plus",
+    "certifi",
+]
+
+[project.urls]
+Repository = "https://github.com/Backas03/VocaLRC"
+
+[project.scripts]
+vocalrc = "vocalrc.cli:main"
+
+[project.optional-dependencies]
+transcribe = ["faster-whisper>=1.2.1", "ctranslate2>=4.6.3", "av<16", "nvidia-cublas-cu12; sys_platform == 'linux' and platform_machine == 'x86_64'"]
+dev = ["pytest", "alkana", "pykakasi>=2.3"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["vocalrc"]
+
+[tool.setuptools.package-data]
+vocalrc = ["cmudict.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 56 800 364" width="800" height="364" role="img" font-family="-apple-system,'Segoe UI','Yu Gothic UI','Hiragino Sans','Noto Sans JP',Helvetica,Arial,sans-serif">
+<title>Jamendo楽曲の単語単位のタイミング</title><desc>単語の開始: 誤差の中央値 0.03 s, 0.1 s 88.7 %, 0.3 s 97.5 %, 0.5 s 98.2 %; 単語の終了: 誤差の中央値 0.04 s, 0.1 s 76.4 %, 0.3 s 95.0 %, 0.5 s 96.9 %</desc>
+<line x1="56" x2="776" y1="364.0" y2="364.0" stroke="#30363d"/>
+<text x="46.0" y="368.0" fill="#9198a1" font-size="12" text-anchor="end" font-weight="400">50 %</text>
+<line x1="56" x2="776" y1="313.6" y2="313.6" stroke="#30363d"/>
+<text x="46.0" y="317.6" fill="#9198a1" font-size="12" text-anchor="end" font-weight="400">60 %</text>
+<line x1="56" x2="776" y1="263.2" y2="263.2" stroke="#30363d"/>
+<text x="46.0" y="267.2" fill="#9198a1" font-size="12" text-anchor="end" font-weight="400">70 %</text>
+<line x1="56" x2="776" y1="212.8" y2="212.8" stroke="#30363d"/>
+<text x="46.0" y="216.8" fill="#9198a1" font-size="12" text-anchor="end" font-weight="400">80 %</text>
+<line x1="56" x2="776" y1="162.4" y2="162.4" stroke="#30363d"/>
+<text x="46.0" y="166.4" fill="#9198a1" font-size="12" text-anchor="end" font-weight="400">90 %</text>
+<line x1="56" x2="776" y1="112.0" y2="112.0" stroke="#30363d"/>
+<text x="46.0" y="116.0" fill="#9198a1" font-size="12" text-anchor="end" font-weight="400">100 %</text>
+<text x="56.0" y="384.0" fill="#9198a1" font-size="12" text-anchor="middle" font-weight="400">0.0</text>
+<text x="195.2" y="384.0" fill="#9198a1" font-size="12" text-anchor="middle" font-weight="400">0.1</text>
+<text x="334.4" y="384.0" fill="#9198a1" font-size="12" text-anchor="middle" font-weight="400">0.2</text>
+<text x="473.6" y="384.0" fill="#9198a1" font-size="12" text-anchor="middle" font-weight="400">0.3</text>
+<text x="612.8" y="384.0" fill="#9198a1" font-size="12" text-anchor="middle" font-weight="400">0.4</text>
+<text x="752.0" y="384.0" fill="#9198a1" font-size="12" text-anchor="middle" font-weight="400">0.5</text>
+<text x="416.0" y="406.0" fill="#9198a1" font-size="13" text-anchor="middle" font-weight="400">許容誤差 (秒)</text>
+<line x1="16" x2="48" y1="76" y2="76" stroke="#4a9df5" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="32.0" cy="76.0" r="5" fill="#4a9df5" stroke="#0d1117" stroke-width="2"/>
+<text x="56.0" y="80.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">単語の開始 (誤差の中央値 0.03 s)</text>
+<line x1="296" x2="328" y1="76" y2="76" stroke="#7fae2b" stroke-width="3" stroke-dasharray="10 5"/>
+<rect x="307.0" y="71.0" width="10" height="10" fill="#7fae2b" stroke="#0d1117" stroke-width="2"/>
+<text x="336.0" y="80.0" fill="#f0f6fc" font-size="13" text-anchor="start" font-weight="400">単語の終了 (誤差の中央値 0.04 s)</text>
+<polyline points="113.1,364.0 125.6,332.2 139.5,304.5 153.4,279.8 167.4,261.7 181.3,246.1 195.2,230.9 209.1,217.3 223.0,205.2 237.0,195.7 250.9,187.1 264.8,180.5 278.7,174.5 292.6,168.4 306.6,163.9 320.5,159.9 334.4,154.8 348.3,151.8 362.2,149.3 376.2,147.8 390.1,146.3 404.0,144.3 417.9,142.7 431.8,140.7 445.8,139.2 459.7,138.2 473.6,137.2 487.5,136.7 501.4,135.7 515.4,134.7 529.3,134.2 543.2,133.2 557.1,132.7 571.0,132.2 585.0,131.7 598.9,130.6 612.8,130.6 626.7,130.1 640.6,130.1 654.6,129.6 668.5,129.1 682.4,129.1 696.3,128.6 710.2,128.1 724.2,127.6 738.1,127.6 752.0,127.6" fill="none" stroke="#7fae2b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 5"/>
+<polyline points="95.7,364.0 97.8,352.9 111.7,295.5 125.6,256.6 139.5,228.9 153.4,206.8 167.4,191.6 181.3,179.0 195.2,169.0 209.1,160.9 223.0,153.8 237.0,148.8 250.9,143.8 264.8,141.2 278.7,138.7 292.6,135.2 306.6,133.7 320.5,132.7 334.4,131.2 348.3,129.6 362.2,128.6 376.2,128.1 390.1,127.1 404.0,126.6 417.9,126.1 431.8,125.6 445.8,125.1 459.7,124.6 473.6,124.6 487.5,124.6 501.4,124.1 515.4,124.1 529.3,124.1 543.2,123.6 557.1,123.1 571.0,123.1 585.0,122.6 598.9,122.6 612.8,122.1 626.7,122.1 640.6,122.1 654.6,121.6 668.5,121.6 682.4,121.6 696.3,121.6 710.2,121.6 724.2,121.6 738.1,121.1 752.0,121.1" fill="none" stroke="#4a9df5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/>
+<circle cx="195.2" cy="169.0" r="5" fill="#4a9df5" stroke="#0d1117" stroke-width="2"/>
+<text x="195.2" y="157.0" fill="#4a9df5" font-size="14" text-anchor="middle" font-weight="600" stroke="#0d1117" stroke-width="4" paint-order="stroke">88.7</text>
+<circle cx="473.6" cy="124.6" r="5" fill="#4a9df5" stroke="#0d1117" stroke-width="2"/>
+<text x="473.6" y="112.6" fill="#4a9df5" font-size="14" text-anchor="middle" font-weight="600" stroke="#0d1117" stroke-width="4" paint-order="stroke">97.5</text>
+<circle cx="752.0" cy="121.1" r="4" fill="#4a9df5" stroke="#0d1117" stroke-width="2"/>
+<text x="752.0" y="109.1" fill="#4a9df5" font-size="14" text-anchor="middle" font-weight="600" stroke="#0d1117" stroke-width="4" paint-order="stroke">98.2</text>
+<rect x="190.2" y="225.9" width="10" height="10" fill="#7fae2b" stroke="#0d1117" stroke-width="2"/>
+<text x="204.2" y="245.9" fill="#7fae2b" font-size="14" text-anchor="start" font-weight="600" stroke="#0d1117" stroke-width="4" paint-order="stroke">76.4</text>
+<rect x="468.6" y="132.2" width="10" height="10" fill="#7fae2b" stroke="#0d1117" stroke-width="2"/>
+<text x="473.6" y="160.2" fill="#7fae2b" font-size="14" text-anchor="middle" font-weight="600" stroke="#0d1117" stroke-width="4" paint-order="stroke">95.0</text>
+<rect x="748.0" y="123.6" width="8" height="8" fill="#7fae2b" stroke="#0d1117" stroke-width="2"/>
+<text x="752.0" y="150.6" fill="#7fae2b" font-size="14" text-anchor="middle" font-weight="600" stroke="#0d1117" stroke-width="4" paint-order="stroke">96.9</text>
+</svg>

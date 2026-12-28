@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 56 800 494" width="800" height="494" role="img" font-family="-apple-system,'Segoe UI','Malgun Gothic','Noto Sans KR',Helvetica,Arial,sans-serif">
+<title>테스트 세트별 가사 타이밍</title><desc>Jamendo 영어 곡, VocaLRC: 중앙값 오차 0.03 s, 0.1초 이내 88.9 %, 0.3초 이내 95.9 %, 0.5초 이내 97.1 %; Jamendo 영어 곡, MMS: 중앙값 오차 0.05 s, 0.1초 이내 67.4 %, 0.3초 이내 74.5 %, 0.5초 이내 76.0 %; Jamendo 영어 곡, Whisper large-v3-turbo: 중앙값 오차 0.23 s, 0.1초 이내 25.2 %, 0.3초 이내 54.3 %, 0.5초 이내 71.0 %; 일본어 보컬로이드 곡, VocaLRC: 중앙값 오차 0.07 s, 0.1초 이내 65.5 %, 0.3초 이내 93.5 %, 0.5초 이내 96.0 %; 일본어 보컬로이드 곡, MMS: 중앙값 오차 0.11 s, 0.1초 이내 47.2 %, 0.3초 이내 73.1 %, 0.5초 이내 76.4 %; 일본어 보컬로이드 곡, Whisper large-v3-turbo: 중앙값 오차 0.18 s, 0.1초 이내 27.8 %, 0.3초 이내 55.2 %, 0.5초 이내 66.9 %; 일본어 일반 가수 곡, VocaLRC: 중앙값 오차 0.09 s, 0.1초 이내 55.7 %, 0.3초 이내 89.8 %, 0.5초 이내 94.3 %; 일본어 일반 가수 곡, MMS: 중앙값 오차 0.10 s, 0.1초 이내 50.3 %, 0.3초 이내 83.3 %, 0.5초 이내 88.6 %; 일본어 일반 가수 곡, Whisper large-v3-turbo: 중앙값 오차 0.17 s, 0.1초 이내 29.7 %, 0.3초 이내 65.5 %, 0.5초 이내 78.8 %; 한국어 곡 (1차 세트), VocaLRC: 중앙값 오차 0.10 s, 0.1초 이내 52.5 %, 0.3초 이내 90.1 %, 0.5초 이내 96.8 %; 한국어 곡 (1차 세트), MMS: 중앙값 오차 0.12 s, 0.1초 이내 45.2 %, 0.3초 이내 77.9 %, 0.5초 이내 86.6 %; 한국어 곡 (1차 세트), Whisper large-v3-turbo: 중앙값 오차 0.33 s, 0.1초 이내 19.2 %, 0.3초 이내 42.0 %, 0.5초 이내 55.6 %; 한국어 곡 (2차 세트), VocaLRC: 중앙값 오차 0.12 s, 0.1초 이내 44.9 %, 0.3초 이내 83.3 %, 0.5초 이내 90.7 %; 한국어 곡 (2차 세트), MMS: 중앙값 오차 0.15 s, 0.1초 이내 37.2 %, 0.3초 이내 70.1 %, 0.5초 이내 79.3 %; 한국어 곡 (2차 세트), Whisper large-v3-turbo: 중앙값 오차 0.40 s, 0.1초 이내 17.0 %, 0.3초 이내 36.7 %, 0.5초 이내 51.6 %; 영어 곡 (1차 세트), VocaLRC: 중앙값 오차 0.11 s, 0.1초 이내 47.1 %, 0.3초 이내 83.4 %, 0.5초 이내 90.8 %; 영어 곡 (1차 세트), MMS: 중앙값 오차 0.16 s, 0.1초 이내 37.3 %, 0.3초 이내 65.6 %, 0.5초 이내 74.2 %; 영어 곡 (1차 세트), Whisper large-v3-turbo: 중앙값 오차 0.25 s, 0.1초 이내 24.6 %, 0.3초 이내 50.6 %, 0.5초 이내 66.8 %; 영어 곡 (2차 세트), VocaLRC: 중앙값 오차 0.12 s, 0.1초 이내 43.8 %, 0.3초 이내 78.8 %, 0.5초 이내 89.0 %; 영어 곡 (2차 세트), MMS: 중앙값 오차 0.22 s, 0.1초 이내 31.7 %, 0.3초 이내 56.9 %, 0.5초 이내 66.7 %; 영어 곡 (2차 세트), Whisper large-v3-turbo: 중앙값 오차 0.29 s, 0.1초 이내 19.6 %, 0.3초 이내 45.3 %, 0.5초 이내 59.6 %</desc>
+<rect x="16" y="69" width="13" height="13" rx="3" fill="#257de0"/>
+<text x="36.0" y="80.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">VocaLRC</text>
+<rect x="116" y="69" width="13" height="13" rx="3" fill="#d6568c"/>
+<text x="136.0" y="80.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">MMS</text>
+<rect x="186" y="69" width="13" height="13" rx="3" fill="#e0601f"/>
+<text x="206.0" y="80.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="400">Whisper large-v3-turbo</text>
+<text x="212.0" y="152.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">Jamendo 영어 곡</text>
+<text x="212.0" y="212.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">일본어 보컬로이드 곡</text>
+<text x="212.0" y="272.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">일본어 일반 가수 곡</text>
+<text x="212.0" y="332.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">한국어 곡 (1차 세트)</text>
+<text x="212.0" y="392.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">한국어 곡 (2차 세트)</text>
+<text x="212.0" y="452.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">영어 곡 (1차 세트)</text>
+<text x="212.0" y="512.0" fill="#1f2328" font-size="13" text-anchor="end" font-weight="400">영어 곡 (2차 세트)</text>
+<text x="224.0" y="112.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">중앙값 오차</text>
+<line x1="224.0" x2="224.0" y1="122" y2="534" stroke="#e4e7eb"/>
+<path d="M224.0 126.0h2.1a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-2.1z" fill="#257de0"/>
+<text x="236.1" y="137.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">0.03 s</text>
+<path d="M224.0 141.0h6.1a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-6.1z" fill="#d6568c"/>
+<text x="240.1" y="152.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">0.05 s</text>
+<path d="M224.0 156.0h42.6a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-42.6z" fill="#e0601f"/>
+<text x="276.6" y="167.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">0.23 s</text>
+<path d="M224.0 186.0h10.2a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-10.2z" fill="#257de0"/>
+<text x="244.2" y="197.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">0.07 s</text>
+<path d="M224.0 201.0h18.3a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-18.3z" fill="#d6568c"/>
+<text x="252.3" y="212.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">0.11 s</text>
+<path d="M224.0 216.0h32.4a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-32.4z" fill="#e0601f"/>
+<text x="266.4" y="227.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">0.18 s</text>
+<path d="M224.0 246.0h14.2a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-14.2z" fill="#257de0"/>
+<text x="248.2" y="257.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">0.09 s</text>
+<path d="M224.0 261.0h16.2a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-16.2z" fill="#d6568c"/>
+<text x="250.2" y="272.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">0.10 s</text>
+<path d="M224.0 276.0h30.4a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-30.4z" fill="#e0601f"/>
+<text x="264.4" y="287.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">0.17 s</text>
+<path d="M224.0 306.0h16.2a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-16.2z" fill="#257de0"/>
+<text x="250.2" y="317.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">0.10 s</text>
+<path d="M224.0 321.0h20.3a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-20.3z" fill="#d6568c"/>
+<text x="254.3" y="332.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">0.12 s</text>
+<path d="M224.0 336.0h62.8a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-62.8z" fill="#e0601f"/>
+<text x="296.8" y="347.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">0.33 s</text>
+<path d="M224.0 366.0h20.3a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-20.3z" fill="#257de0"/>
+<text x="254.3" y="377.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">0.12 s</text>
+<path d="M224.0 381.0h26.4a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-26.4z" fill="#d6568c"/>
+<text x="260.4" y="392.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">0.15 s</text>
+<path d="M224.0 396.0h77.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-77.0z" fill="#e0601f"/>
+<text x="311.0" y="407.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">0.40 s</text>
+<path d="M224.0 426.0h18.3a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-18.3z" fill="#257de0"/>
+<text x="252.3" y="437.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">0.11 s</text>
+<path d="M224.0 441.0h28.4a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-28.4z" fill="#d6568c"/>
+<text x="262.4" y="452.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">0.16 s</text>
+<path d="M224.0 456.0h46.6a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-46.6z" fill="#e0601f"/>
+<text x="280.6" y="467.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">0.25 s</text>
+<path d="M224.0 486.0h20.3a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-20.3z" fill="#257de0"/>
+<text x="254.3" y="497.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">0.12 s</text>
+<path d="M224.0 501.0h40.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-40.5z" fill="#d6568c"/>
+<text x="274.6" y="512.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">0.22 s</text>
+<path d="M224.0 516.0h54.7a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-54.7z" fill="#e0601f"/>
+<text x="288.7" y="527.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">0.29 s</text>
+<text x="365.0" y="112.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">0.1초 이내</text>
+<line x1="365.0" x2="365.0" y1="122" y2="534" stroke="#e4e7eb"/>
+<path d="M365.0 126.0h68.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-68.0z" fill="#257de0"/>
+<text x="443.0" y="137.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">88.9 %</text>
+<path d="M365.0 141.0h50.6a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-50.6z" fill="#d6568c"/>
+<text x="425.6" y="152.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">67.4 %</text>
+<path d="M365.0 156.0h16.4a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-16.4z" fill="#e0601f"/>
+<text x="391.4" y="167.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">25.2 %</text>
+<path d="M365.0 186.0h49.1a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-49.1z" fill="#257de0"/>
+<text x="424.1" y="197.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">65.5 %</text>
+<path d="M365.0 201.0h34.2a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-34.2z" fill="#d6568c"/>
+<text x="409.2" y="212.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">47.2 %</text>
+<path d="M365.0 216.0h18.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-18.5z" fill="#e0601f"/>
+<text x="393.5" y="227.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">27.8 %</text>
+<path d="M365.0 246.0h41.1a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-41.1z" fill="#257de0"/>
+<text x="416.1" y="257.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">55.7 %</text>
+<path d="M365.0 261.0h36.7a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-36.7z" fill="#d6568c"/>
+<text x="411.7" y="272.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">50.3 %</text>
+<path d="M365.0 276.0h20.1a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-20.1z" fill="#e0601f"/>
+<text x="395.1" y="287.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">29.7 %</text>
+<path d="M365.0 306.0h38.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-38.5z" fill="#257de0"/>
+<text x="413.5" y="317.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">52.5 %</text>
+<path d="M365.0 321.0h32.6a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-32.6z" fill="#d6568c"/>
+<text x="407.6" y="332.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">45.2 %</text>
+<path d="M365.0 336.0h11.6a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-11.6z" fill="#e0601f"/>
+<text x="386.6" y="347.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">19.2 %</text>
+<path d="M365.0 366.0h32.4a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-32.4z" fill="#257de0"/>
+<text x="407.4" y="377.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">44.9 %</text>
+<path d="M365.0 381.0h26.1a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-26.1z" fill="#d6568c"/>
+<text x="401.1" y="392.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">37.2 %</text>
+<path d="M365.0 396.0h9.8a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-9.8z" fill="#e0601f"/>
+<text x="384.8" y="407.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">17.0 %</text>
+<path d="M365.0 426.0h34.2a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-34.2z" fill="#257de0"/>
+<text x="409.2" y="437.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">47.1 %</text>
+<path d="M365.0 441.0h26.2a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-26.2z" fill="#d6568c"/>
+<text x="401.2" y="452.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">37.3 %</text>
+<path d="M365.0 456.0h15.9a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-15.9z" fill="#e0601f"/>
+<text x="390.9" y="467.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">24.6 %</text>
+<path d="M365.0 486.0h31.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-31.5z" fill="#257de0"/>
+<text x="406.5" y="497.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">43.8 %</text>
+<path d="M365.0 501.0h21.7a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-21.7z" fill="#d6568c"/>
+<text x="396.7" y="512.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">31.7 %</text>
+<path d="M365.0 516.0h11.9a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-11.9z" fill="#e0601f"/>
+<text x="386.9" y="527.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">19.6 %</text>
+<text x="506.0" y="112.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">0.3초 이내</text>
+<line x1="506.0" x2="506.0" y1="122" y2="534" stroke="#e4e7eb"/>
+<path d="M506.0 126.0h73.7a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-73.7z" fill="#257de0"/>
+<text x="589.7" y="137.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">95.9 %</text>
+<path d="M506.0 141.0h56.3a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-56.3z" fill="#d6568c"/>
+<text x="572.3" y="152.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">74.5 %</text>
+<path d="M506.0 156.0h40.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-40.0z" fill="#e0601f"/>
+<text x="556.0" y="167.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">54.3 %</text>
+<path d="M506.0 186.0h71.7a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-71.7z" fill="#257de0"/>
+<text x="587.7" y="197.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">93.5 %</text>
+<path d="M506.0 201.0h55.2a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-55.2z" fill="#d6568c"/>
+<text x="571.2" y="212.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">73.1 %</text>
+<path d="M506.0 216.0h40.7a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-40.7z" fill="#e0601f"/>
+<text x="556.7" y="227.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">55.2 %</text>
+<path d="M506.0 246.0h68.7a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-68.7z" fill="#257de0"/>
+<text x="584.7" y="257.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">89.8 %</text>
+<path d="M506.0 261.0h63.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-63.5z" fill="#d6568c"/>
+<text x="579.5" y="272.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">83.3 %</text>
+<path d="M506.0 276.0h49.1a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-49.1z" fill="#e0601f"/>
+<text x="565.1" y="287.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">65.5 %</text>
+<path d="M506.0 306.0h69.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-69.0z" fill="#257de0"/>
+<text x="585.0" y="317.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">90.1 %</text>
+<path d="M506.0 321.0h59.1a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-59.1z" fill="#d6568c"/>
+<text x="575.1" y="332.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">77.9 %</text>
+<path d="M506.0 336.0h30.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-30.0z" fill="#e0601f"/>
+<text x="546.0" y="347.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">42.0 %</text>
+<path d="M506.0 366.0h63.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-63.5z" fill="#257de0"/>
+<text x="579.5" y="377.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">83.3 %</text>
+<path d="M506.0 381.0h52.8a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-52.8z" fill="#d6568c"/>
+<text x="568.8" y="392.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">70.1 %</text>
+<path d="M506.0 396.0h25.7a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-25.7z" fill="#e0601f"/>
+<text x="541.7" y="407.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">36.7 %</text>
+<path d="M506.0 426.0h63.6a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-63.6z" fill="#257de0"/>
+<text x="579.6" y="437.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">83.4 %</text>
+<path d="M506.0 441.0h49.1a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-49.1z" fill="#d6568c"/>
+<text x="565.1" y="452.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">65.6 %</text>
+<path d="M506.0 456.0h37.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-37.0z" fill="#e0601f"/>
+<text x="553.0" y="467.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">50.6 %</text>
+<path d="M506.0 486.0h59.8a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-59.8z" fill="#257de0"/>
+<text x="575.8" y="497.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">78.8 %</text>
+<path d="M506.0 501.0h42.1a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-42.1z" fill="#d6568c"/>
+<text x="558.1" y="512.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">56.9 %</text>
+<path d="M506.0 516.0h32.7a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-32.7z" fill="#e0601f"/>
+<text x="548.7" y="527.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">45.3 %</text>
+<text x="647.0" y="112.0" fill="#1f2328" font-size="13" text-anchor="start" font-weight="600">0.5초 이내</text>
+<line x1="647.0" x2="647.0" y1="122" y2="534" stroke="#e4e7eb"/>
+<path d="M647.0 126.0h74.7a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-74.7z" fill="#257de0"/>
+<text x="731.7" y="137.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">97.1 %</text>
+<path d="M647.0 141.0h57.6a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-57.6z" fill="#d6568c"/>
+<text x="714.6" y="152.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">76.0 %</text>
+<path d="M647.0 156.0h53.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-53.5z" fill="#e0601f"/>
+<text x="710.5" y="167.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">71.0 %</text>
+<path d="M647.0 186.0h73.8a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-73.8z" fill="#257de0"/>
+<text x="730.8" y="197.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">96.0 %</text>
+<path d="M647.0 201.0h57.9a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-57.9z" fill="#d6568c"/>
+<text x="714.9" y="212.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">76.4 %</text>
+<path d="M647.0 216.0h50.2a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-50.2z" fill="#e0601f"/>
+<text x="707.2" y="227.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">66.9 %</text>
+<path d="M647.0 246.0h72.4a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-72.4z" fill="#257de0"/>
+<text x="729.4" y="257.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">94.3 %</text>
+<path d="M647.0 261.0h67.8a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-67.8z" fill="#d6568c"/>
+<text x="724.8" y="272.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">88.6 %</text>
+<path d="M647.0 276.0h59.8a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-59.8z" fill="#e0601f"/>
+<text x="716.8" y="287.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">78.8 %</text>
+<path d="M647.0 306.0h74.4a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-74.4z" fill="#257de0"/>
+<text x="731.4" y="317.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">96.8 %</text>
+<path d="M647.0 321.0h66.1a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-66.1z" fill="#d6568c"/>
+<text x="723.1" y="332.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">86.6 %</text>
+<path d="M647.0 336.0h41.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-41.0z" fill="#e0601f"/>
+<text x="698.0" y="347.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">55.6 %</text>
+<path d="M647.0 366.0h69.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-69.5z" fill="#257de0"/>
+<text x="726.5" y="377.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">90.7 %</text>
+<path d="M647.0 381.0h60.2a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-60.2z" fill="#d6568c"/>
+<text x="717.2" y="392.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">79.3 %</text>
+<path d="M647.0 396.0h37.8a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-37.8z" fill="#e0601f"/>
+<text x="694.8" y="407.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">51.6 %</text>
+<path d="M647.0 426.0h69.5a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-69.5z" fill="#257de0"/>
+<text x="726.5" y="437.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">90.8 %</text>
+<path d="M647.0 441.0h56.1a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-56.1z" fill="#d6568c"/>
+<text x="713.1" y="452.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">74.2 %</text>
+<path d="M647.0 456.0h50.1a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-50.1z" fill="#e0601f"/>
+<text x="707.1" y="467.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">66.8 %</text>
+<path d="M647.0 486.0h68.1a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-68.1z" fill="#257de0"/>
+<text x="725.1" y="497.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="700">89.0 %</text>
+<path d="M647.0 501.0h50.0a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-50.0z" fill="#d6568c"/>
+<text x="707.0" y="512.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">66.7 %</text>
+<path d="M647.0 516.0h44.3a4 4 0 0 1 4 4v5a4 4 0 0 1 -4 4h-44.3z" fill="#e0601f"/>
+<text x="701.3" y="527.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="400">59.6 %</text>
+</svg>

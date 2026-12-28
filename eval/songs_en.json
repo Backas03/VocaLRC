@@ -1,0 +1,200 @@
+[
+  {
+    "id": "en_someone_like_you",
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "language": "en",
+    "youtube": "hLQl3WQQoQ0",
+    "duration": 285,
+    "lrclib": 7137504,
+    "lrclib_gap": 0.0,
+    "video_title": "Adele - Someone Like You (Official Music Video)"
+  },
+  {
+    "id": "en_rolling_in_the_deep",
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "language": "en",
+    "youtube": "bDtjO-R0QSo",
+    "duration": 228,
+    "lrclib": 7137377,
+    "lrclib_gap": 0.0,
+    "video_title": "Adele - Rolling In The Deep"
+  },
+  {
+    "id": "en_shape_of_you",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "language": "en",
+    "youtube": "4jh2H5qFb44",
+    "duration": 234,
+    "lrclib": 8352991,
+    "lrclib_gap": 0.0,
+    "video_title": "Ed Sheeran - Shape of You"
+  },
+  {
+    "id": "en_perfect",
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "language": "en",
+    "youtube": "XXww1SikEMY",
+    "duration": 263,
+    "lrclib": 8244758,
+    "lrclib_gap": 0.0,
+    "video_title": "Ed Sheeran - Perfect (한국어 자막/해석/가사)"
+  },
+  {
+    "id": "en_bad_guy",
+    "title": "bad guy",
+    "artist": "Billie Eilish",
+    "language": "en",
+    "youtube": "ayxYgDgBD3g",
+    "duration": 192,
+    "lrclib": 7821352,
+    "lrclib_gap": 0.0,
+    "video_title": "Billie Eilish - bad guy (Lyrics)"
+  },
+  {
+    "id": "en_let_it_be",
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "language": "en",
+    "youtube": "dSSqHhAqxrk",
+    "duration": 244,
+    "lrclib": 4808551,
+    "lrclib_gap": 1.0,
+    "video_title": "The Beatles - Let It Be (Lyrics) [4K Lyric Video]"
+  },
+  {
+    "id": "en_bohemian_rhapsody",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "language": "en",
+    "youtube": "axAtWjn3MfI",
+    "duration": 355,
+    "lrclib": 7510479,
+    "lrclib_gap": 0.0,
+    "video_title": "Queen - Bohemian Rhapsody (with lyrics)"
+  },
+  {
+    "id": "en_viva_la_vida",
+    "title": "Viva la Vida",
+    "artist": "Coldplay",
+    "language": "en",
+    "youtube": "Rihdz-5_VmY",
+    "duration": 242,
+    "lrclib": 4147944,
+    "lrclib_gap": 0.0,
+    "video_title": "Coldplay - Viva La Vida HQ (Audio)"
+  },
+  {
+    "id": "en_yellow",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "language": "en",
+    "youtube": "O70-xOKIxMs",
+    "duration": 267,
+    "lrclib": 7831633,
+    "lrclib_gap": 0.0,
+    "video_title": "Yellow - Coldplay HQ Audio"
+  },
+  {
+    "id": "en_lose_yourself",
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "language": "en",
+    "youtube": "t_x_VkEgtm8",
+    "duration": 327,
+    "lrclib": 30400627,
+    "lrclib_gap": 0.0,
+    "video_title": "Eminem - Lose Yourself (Lyrics)"
+  },
+  {
+    "id": "en_someone_you_loved",
+    "title": "Someone You Loved",
+    "artist": "Lewis Capaldi",
+    "language": "en",
+    "youtube": "uV8APS1I91E",
+    "duration": 182,
+    "lrclib": 7371891,
+    "lrclib_gap": 0.0,
+    "video_title": "Lewis Capaldi - Someone You Loved [가사해석/번역/자막]"
+  },
+  {
+    "id": "en_counting_stars",
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "language": "en",
+    "youtube": "4WgWGcED0JQ",
+    "duration": 259,
+    "lrclib": 28964152,
+    "lrclib_gap": 0.0,
+    "video_title": "One Republic - Counting Stars"
+  },
+  {
+    "id": "en_believer",
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "language": "en",
+    "youtube": "bpDHtLrVc3M",
+    "duration": 204,
+    "lrclib": 8275520,
+    "lrclib_gap": 0.0,
+    "video_title": "Imagine Dragons - Believer (한국어 자막/해석/가사)"
+  },
+  {
+    "id": "en_drivers_license",
+    "title": "drivers license",
+    "artist": "Olivia Rodrigo",
+    "language": "en",
+    "youtube": "OxEfddNnSQk",
+    "duration": 242,
+    "lrclib": 7518242,
+    "lrclib_gap": 0.0,
+    "video_title": "Olivia Rodrigo - drivers license (Lyrics)"
+  },
+  {
+    "id": "en_stay_with_me",
+    "title": "Stay With Me",
+    "artist": "Sam Smith",
+    "language": "en",
+    "youtube": "bXDSR4GggUU",
+    "duration": 173,
+    "lrclib": 8278531,
+    "lrclib_gap": 0.0,
+    "video_title": "Sam Smith - Stay With Me (Lyric Video)"
+  },
+  {
+    "id": "en_all_of_me",
+    "title": "All of Me",
+    "artist": "John Legend",
+    "language": "en",
+    "youtube": "4zXUHvfoEyQ",
+    "duration": 270,
+    "lrclib": 7517034,
+    "lrclib_gap": 0.0,
+    "video_title": "John Legend - All of Me (Audio)"
+  },
+  {
+    "id": "en_wonderwall",
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "language": "en",
+    "youtube": "8LaTzWMbShY",
+    "duration": 259,
+    "lrclib": 4833378,
+    "lrclib_gap": 0.0,
+    "video_title": "Oasis - Wonderwall (Lyrics)"
+  },
+  {
+    "id": "en_stressed_out",
+    "title": "Stressed Out",
+    "artist": "Twenty One Pilots",
+    "language": "en",
+    "youtube": "Kl9foWfFr-o",
+    "duration": 202,
+    "lrclib": 7517487,
+    "lrclib_gap": 0.0,
+    "video_title": "Twenty One Pilots - Stressed Out Lyrics"
+  }
+]
