@@ -214,4 +214,6 @@ VOCALOID楽曲での精度（100からCERを引いた値）とVRAM使用量で�
 
 ## ライセンス
 
-コードおよび `vocalrc-align-v1` は [MIT License](LICENSE) の下で公開されています。`vocalrc-transcribe-v1` はWhisper large-v3を改変したモデルのため、[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) が適用されます。`vocalrc/cmudict.dict` はCMU発音辞書であり、[独自のライセンス](vocalrc/cmudict.LICENSE)が適用されます。
+コード、`vocalrc-align-v1`: [MIT License](LICENSE) <br>
+`vocalrc-transcribe-v1`: [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) <br>
+`vocalrc/cmudict.dict`: (CMU Pronouncing Dictionary) [独自のライセンス](vocalrc/cmudict.LICENSE)
