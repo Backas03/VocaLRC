@@ -214,4 +214,6 @@ Accuracy on the Vocaloid songs (100 minus CER) against VRAM use. Up is more accu
 
 ## License
 
-The code and `vocalrc-align-v1` are under the [MIT License](LICENSE). `vocalrc-transcribe-v1` is a modified version of Whisper large-v3 and stays under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). `vocalrc/cmudict.dict` is the CMU Pronouncing Dictionary under [its own license](vocalrc/cmudict.LICENSE).
+Code, `vocalrc-align-v1`: [MIT License](LICENSE) <br>
+`vocalrc-transcribe-v1`: [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). <br>
+`vocalrc/cmudict.dict`: (CMU Pronouncing Dictionary) [its own license](vocalrc/cmudict.LICENSE).
