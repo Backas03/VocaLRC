@@ -13,8 +13,8 @@ ALAモデルは、歌詞の行単位と**単語単位のタイミング**をど�
 VocaLRCが検出した行・単語・文字のタイミングを、ウェブの歌詞ページに表示した動画です。4曲とも、アライメントモデルの学習には使用していません。
 
 <table>
-<tr><td width="50%"><b>VOCALOID</b><br><video src="https://github.com/user-attachments/assets/DEMO-VOCA" controls></video></td><td width="50%"><b>日本語</b><br><video src="https://github.com/user-attachments/assets/DEMO-JA" controls></video></td></tr>
-<tr><td width="50%"><b>韓国語</b><br><video src="https://github.com/user-attachments/assets/DEMO-KO" controls></video></td><td width="50%"><b>英語</b><br><video src="https://github.com/user-attachments/assets/DEMO-EN" controls></video></td></tr>
+<tr><td width="50%"><b>VOCALOID</b><br><video src="https://github.com/user-attachments/assets/ddf3c2c6-0701-438c-a4e1-85d4ea751e48" controls></video></td><td width="50%"><b>日本語</b><br><video src="https://github.com/user-attachments/assets/1b93f56f-3b9c-4e07-a3ba-d1605291f4b6" controls></video></td></tr>
+<tr><td width="50%"><b>韓国語</b><br><video src="https://github.com/user-attachments/assets/612d8d39-fd79-4569-a1b1-0be9d69dd97e" controls></video></td><td width="50%"><b>英語</b><br><video src="https://github.com/user-attachments/assets/66758234-da94-43e0-9f97-bb1530e2d47e" controls></video></td></tr>
 </table>
 
 使用楽曲: [アンスロポフォビア feat. 初音ミク](https://www.youtube.com/watch?v=YyX9J1Azkx0) (リスミー, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)), [可愛くてごめん feat. ちゅーたん（CV：早見沙織）](https://commons.wikimedia.org/wiki/File:%E5%8F%AF%E6%84%9B%E3%81%8F%E3%81%A6%E3%81%94%E3%82%81%E3%82%93_feat._%E3%81%A1%E3%82%85%E3%83%BC%E3%81%9F%E3%82%93%EF%BC%88CV%EF%BC%9A%E6%97%A9%E8%A6%8B%E6%B2%99%E7%B9%94%EF%BC%89%EF%BC%8FHoneyWorks.webm) (HoneyWorks, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)), [아예 (Ah Yeah)](https://commons.wikimedia.org/wiki/File:%28EXID%28%EC%9D%B4%EC%97%91%EC%8A%A4%EC%95%84%EC%9D%B4%EB%94%94%29%29_%EC%95%84%EC%98%88_%28Ah_Yeah%29_Music_Video_%28Official_MV%29.webm) (EXID, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)), [Is It Right?](https://www.jamendo.com/track/1559614/is-it-right) (Lower Loveday, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/))。楽曲の一部に歌詞画面を加えた動画で、各動画には元の楽曲のライセンスがそのまま適用されます。
