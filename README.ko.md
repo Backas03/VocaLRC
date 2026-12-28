@@ -214,4 +214,6 @@ CER은 수치가 낮을수록 정확합니다. Kana CER은 발음(읽기) 기준
 
 ## 라이선스
 
-코드와 `vocalrc-align-v1`은 [MIT License](LICENSE)를 따릅니다. `vocalrc-transcribe-v1`은 Whisper large-v3를 수정한 모델이므로 [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)을 따릅니다. `vocalrc/cmudict.dict`는 CMU 발음 사전으로 [별도 라이선스](vocalrc/cmudict.LICENSE)가 적용됩니다.
+코드, `vocalrc-align-v1`:[MIT License](LICENSE) <br>
+`vocalrc-transcribe-v1`: [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) <br>
+`vocalrc/cmudict.dict`: (CMU Pronouncing Dictionary) [별도 라이선스](vocalrc/cmudict.LICENSE)
