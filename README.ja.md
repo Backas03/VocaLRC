@@ -46,8 +46,8 @@ Windows環境でNVIDIA GPUを使用する場合は、上記コマンドを実行
 
 | モデル | 機能 | 対応言語 | 予測単位 | サイズ |
 |---|---|---|---|---|
-| `vocalrc-align-v1` | ALA | 日本語・韓国語・英語 | 音素（Phones） | 25 MB |
-| `vocalrc-transcribe-v1` | ASR | 日本語（韓国語・英語でも使用可能） | 歌詞テキスト | 1.6 GB |
+| [`vocalrc-align-v1`](https://huggingface.co/Backas03/vocalrc-align-v1) | ALA | 日本語・韓国語・英語 | 音素（Phones） | 25 MB |
+| [`vocalrc-transcribe-v1`](https://huggingface.co/Backas03/vocalrc-transcribe-v1) | ASR | 日本語（韓国語・英語でも使用可能） | 歌詞テキスト | 1.6 GB |
 
 `vocalrc-align-v1` のエンコーダ（1.6 GB）はHugging Faceから別途ダウンロードされます。RTX 5080環境では、VRAM消費量は約3 GBで、4分間の楽曲を約1秒でアライメントできます。CPU環境では同じ楽曲の処理に約40秒かかります。
 

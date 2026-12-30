@@ -46,8 +46,8 @@ Windows 환경에서 NVIDIA GPU를 사용하려면 위 명령어를 실행하기
 
 | 모델 | 기능 | 지원 언어 | 예측 단위 | 용량 |
 |---|---|---|---|---|
-| `vocalrc-align-v1` | ALA | 일본어, 한국어, 영어 | 음소 (Phones) | 25 MB |
-| `vocalrc-transcribe-v1` | ASR | 일본어 (한국어·영어도 사용 가능) | 가사 텍스트 | 1.6 GB |
+| [`vocalrc-align-v1`](https://huggingface.co/Backas03/vocalrc-align-v1) | ALA | 일본어, 한국어, 영어 | 음소 (Phones) | 25 MB |
+| [`vocalrc-transcribe-v1`](https://huggingface.co/Backas03/vocalrc-transcribe-v1) | ASR | 일본어 (한국어·영어도 사용 가능) | 가사 텍스트 | 1.6 GB |
 
 `vocalrc-align-v1`의 인코더(1.6 GB)는 Hugging Face에서 별도로 다운로드됩니다. RTX 5080 기준으로 VRAM을 약 3 GB 사용하며, 4분 길이의 곡을 약 1초 만에 정렬할 수 있습니다. CPU 환경에서는 같은 곡을 처리하는 데 약 40초가 소요됩니다.
 

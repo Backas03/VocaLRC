@@ -46,8 +46,8 @@ To use an NVIDIA GPU on Windows, please install the CUDA builds of [`torch` and 
 
 | Model | Task | Languages | Predicts | Size |
 |---|---|---|---|---|
-| `vocalrc-align-v1` | ALA | Japanese, Korean, English | phones | 25 MB |
-| `vocalrc-transcribe-v1` | ASR | Japanese (also usable for Korean and English) | lyrics text | 1.6 GB |
+| [`vocalrc-align-v1`](https://huggingface.co/Backas03/vocalrc-align-v1) | ALA | Japanese, Korean, English | phones | 25 MB |
+| [`vocalrc-transcribe-v1`](https://huggingface.co/Backas03/vocalrc-transcribe-v1) | ASR | Japanese (also usable for Korean and English) | lyrics text | 1.6 GB |
 
 The encoder for `vocalrc-align-v1` is downloaded separately from Hugging Face (1.6 GB). On an RTX 5080, the model uses about 3 GB of VRAM and aligns a 4-minute song in roughly 1 second. On a CPU, the same song takes about 40 seconds.
 
